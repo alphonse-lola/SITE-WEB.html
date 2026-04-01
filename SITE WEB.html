@@ -1,0 +1,195 @@
+!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Programmation Web 1</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f2f2f2fa;
+}
+
+header{
+background:#003366;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#222;
+text-align:center;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:6px;
+box-shadow:0px 0px 5px gray;
+}
+
+h2{
+color:#003366;
+}
+
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+button{
+padding:10px 15px;
+background:blue;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>COURS DE PROGRAMMATION WEB 1</h1>
+<p>L1 LMD - Informatique</p>
+</header>
+
+<nav>
+<a href="#concept">Concepts</a>
+<a href="#html">HTML</a>
+<a href="#css">CSS</a>
+<a href="#js">JavaScript</a>
+</nav>
+
+<section id="concept">
+<h2>Chapitre I : Concepts fondamentaux du Web</h2>
+
+<p>
+Le Web (World Wide Web) est un système permettant d'accéder à des ressources via Internet à l'aide d'un navigateur.
+</p>
+
+<h3>1. Internet</h3>
+<p>
+Internet est un réseau mondial reliant des millions d’ordinateurs.
+</p>
+
+<h3>2. Site Web</h3>
+<p>
+Un site web est un ensemble de pages web reliées entre elles et accessibles via une adresse (URL).
+</p>
+
+<h3>3. Navigateur</h3>
+<p>
+Un navigateur est un logiciel qui permet d'afficher les pages web (ex: Chrome).
+</p>
+
+<h3>4. Serveur Web</h3>
+<p>
+Un serveur web est un ordinateur qui stocke les sites web et les envoie aux utilisateurs.
+</p>
+
+</section>
+
+<section id="html">
+<h2>Chapitre II : HTML</h2>
+
+<p>
+HTML signifie HyperText Markup Language. Il permet de structurer une page web.
+</p>
+
+<h3>Structure de base</h3>
+<p>
+Une page HTML contient des balises comme &lt;html&gt;, &lt;head&gt;, &lt;body&gt;.
+</p>
+
+<h3>Balises importantes</h3>
+<ul>
+<li>&lt;h1&gt; : titre</li>
+<li>&lt;p&gt; : paragraphe</li>
+<li>&lt;a&gt; : lien</li>
+<li>&lt;img&gt; : image</li>
+<li>&lt;ul&gt; et &lt;li&gt; : listes</li>
+</ul>
+
+</section>
+
+<section id="css">
+<h2>Chapitre III : CSS</h2>
+
+<p>
+CSS signifie Cascading Style Sheets. Il permet de styliser les pages HTML.
+</p>
+
+<h3>Utilisation</h3>
+<p>
+CSS permet de modifier l'apparence des éléments HTML.
+</p>
+
+<h3>Exemples</h3>
+<ul>
+<li>color : couleur du texte</li>
+<li>font-size : taille du texte</li>
+<li>background : couleur de fond</li>
+<li>margin : espace extérieur</li>
+<li>padding : espace intérieur</li>
+</ul>
+
+</section>
+
+<section id="js">
+<h2>Chapitre IV : JavaScript</h2>
+
+<p>
+JavaScript est un langage de programmation utilisé pour ajouter de l’interactivité.
+</p>
+
+<h3>Fonction</h3>
+<p>
+Une fonction permet d'exécuter une action.
+</p>
+
+<h3>Exemple</h3>
+<p>
+Lorsque l'utilisateur clique sur un bouton, un message peut s'afficher.
+</p>
+
+<button onclick="message()">Tester JavaScript</button>
+
+</section>
+
+<footer>
+<p>SITE WEB : Programmation Web 1</p>
+</footer>
+
+<script>
+function message(){
+alert("Bienvenue dans le cours de Programmation Web 1");
+}
+
+</script>
+
+</body>
+</html>
